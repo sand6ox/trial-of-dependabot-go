@@ -4,7 +4,7 @@ go 1.22.0
 
 require (
 	github.com/vmihailenco/msgpack/v5 v5.0.0
-	gopkg.in/yaml.v3 v3.0.0
+	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
